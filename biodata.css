@@ -1,0 +1,44 @@
+body {
+    text-align: center;
+}
+
+form {
+    margin: 30px auto;
+    font-family: sans-serif;
+    background-color: aliceblue;
+    width: 60%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+legend {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.back, a {
+    margin-top: 5px;
+    background-color: #2880b9;
+    color: white;
+    text-decoration: none;
+    width: 70px;
+    height: 40px;
+    border: transparent;
+    border-radius: 5px;
+}
+
+.foto {
+    display: block;
+    margin: 0 auto 35px auto;
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #2880b9;
+}
+
+fieldset{
+    text-align: left;
+    padding: 10px;
+}
